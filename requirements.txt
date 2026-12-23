@@ -1,0 +1,5 @@
+torch==2.0.1
+torch_geometric==2.4.0
+numpy
+matplotlib
+tensorflow  # Deforming Plate TFRecord -> npz 변환에만 필요
